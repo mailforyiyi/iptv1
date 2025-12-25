@@ -1,0 +1,142 @@
+#EXTM3U
+
+############################
+###### NEWS | 新闻 #########
+############################
+
+#EXTINF:-1 group-title="News",CBC News (Canada)
+https://cbcnewslive.akamaized.net/hls/live/2032264/cbcnews/master.m3u8
+
+#EXTINF:-1 group-title="News",CPAC (Canada Parliament)
+https://cpac-english-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="News",BBC News (International)
+https://news.live.bbc.co.uk/bbc_world_service/live/manifest.mpd
+
+#EXTINF:-1 group-title="News",CNN Headlines (FAST)
+https://d1l5hgibjhdc5x.cloudfront.net/fastcnn/playlist.m3u8
+
+#EXTINF:-1 group-title="News",ABC News Live
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnews/master.m3u8
+
+#EXTINF:-1 group-title="News",CBS News
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/playlist.m3u8
+
+#EXTINF:-1 group-title="News",NBC News NOW
+https://nbcnews.akamaized.net/hls/live/2024625/nbcnews/stream.m3u8
+
+#EXTINF:-1 group-title="News",LiveNOW from FOX
+https://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="News",Sky News
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynews/master.m3u8
+
+
+############################
+###### MOVIES | 电影 ########
+############################
+
+#EXTINF:-1 group-title="Movies",Pluto Movies
+https://plutotv-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Movies",Pluto Action Movies
+https://pluto-actionmovies-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Movies",Pluto Sci-Fi
+https://pluto-scifi-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Movies",Pluto Drama
+https://pluto-drama-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Movies",FilmRise Movies
+https://filmrise-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Movies",FilmRise Classics
+https://filmrise-classics-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Movies",Cinevault
+https://cinevault-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Movies",Maverick Movies
+https://maverick-plex.amagi.tv/playlist.m3u8
+
+
+#####################################
+###### DISCOVERY / NATGEO / HISTORY ##
+#####################################
+
+#EXTINF:-1 group-title="Documentary",Science TV
+https://sciencetv-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",Wonder
+https://wonder-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",CuriosityStream
+https://curiositystream-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",NASA TV
+https://ntv1.akamaized.net/hls/live/2011943/NASA-TV1/master.m3u8
+
+#EXTINF:-1 group-title="Documentary",Love Nature
+https://lovenature-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",WildEarth
+https://wildearth-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",EarthX
+https://earthx-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",PBS Nature
+https://pbs-nature-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",Timeline
+https://timeline-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",Smithsonian Channel Selects
+https://smithsonian-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary",Military History
+https://militaryhistory-plex.amagi.tv/playlist.m3u8
+
+
+############################
+###### KIDS / 动画 #########
+############################
+
+#EXTINF:-1 group-title="Kids",PBS Kids
+https://pbs-kids-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids",TVO Kids
+https://tvo-kids-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids",Knowledge Kids
+https://knowledgekids-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids",HappyKids TV
+https://happykids-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids",Kartoon Channel
+https://kartoonchannel-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids",Moonbug Kids
+https://moonbug-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids",Toon Goggles
+https://toongoggles-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids",RetroCrush
+https://retrocrush-plex.amagi.tv/playlist.m3u8
+
+
+############################
+###### LIFESTYLE ###########
+############################
+
+#EXTINF:-1 group-title="Lifestyle",Tastemade
+https://tastemade-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Lifestyle",Travel + Adventure
+https://traveladventure-plex.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Lifestyle",Pluto Lifestyle
+https://plutotv-lifestyle-plex.amagi.tv/playlist.m3u8
